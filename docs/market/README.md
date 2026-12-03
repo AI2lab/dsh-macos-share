@@ -26,7 +26,7 @@ The list is data-driven: every plugin is one YAML file under `data/plugins/`. Th
 generated, so never edit them by hand.
 
 1. Copy `docs/market/awesome-dsh-plugin.yml` to
-   `data/plugins/bakkhos8__dsh-macos-share--plugins-dsh-macos-share.yml`.
+   `data/plugins/AI2lab__dsh-macos-share--plugins-dsh-macos-share.yml`.
 2. Open a pull request that adds only that file (at most 3 entries per PR).
 3. CI checks, in order: entry count, a `dsh.bundle` manifest in the target `package.json`,
    a repository at least one day old, then `awesome-lint` and the site build.

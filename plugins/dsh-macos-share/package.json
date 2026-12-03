@@ -39,10 +39,10 @@
     "share-menu"
   ],
   "license": "MIT",
-  "homepage": "https://github.com/bakkhos8/dsh-macos-share#readme",
+  "homepage": "https://github.com/AI2lab/dsh-macos-share#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bakkhos8/dsh-macos-share.git",
+    "url": "git+https://github.com/AI2lab/dsh-macos-share.git",
     "directory": "plugins/dsh-macos-share"
   },
   "os": [

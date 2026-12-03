@@ -3,7 +3,7 @@ DSH Share 安装与使用
 通过 macOS 系统共享菜单，将同一台 Mac 上的文件、图片、文本和链接发送到 DeepSeek Harness。
 分享内容作为附件放入 Harness 当前会话的输入区，等你手动发送。
 
-下载地址：https://github.com/bakkhos8/dsh-macos-share/releases
+下载地址：https://github.com/AI2lab/dsh-macos-share/releases
 本说明对应“直接安装 DMG”。若想从源码编译安装（需要 Xcode 或命令行工具），见项目 README 的「方式 B — 从源码编译安装（适合专业开发者）」。
 
 使用条件
@@ -71,5 +71,5 @@ DSH Share 安装与使用
 • 卸载会移除分享入口和已连接配置中的接收组件，并将 App 移到废纸篓。
 • 完成后重新打开微信等来源应用以刷新缓存的共享菜单。仅需暂停接收时，在 Harness 中停用 dsh-macos-share 即可。
 
-源码与使用文档：https://github.com/bakkhos8/dsh-macos-share
+源码与使用文档：https://github.com/AI2lab/dsh-macos-share
 代码及文档许可证和头像图标说明包含在 App 的 Resources 目录中。

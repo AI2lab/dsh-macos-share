@@ -19,13 +19,13 @@ DSH Share 是 macOS 本机分享工具，通过系统共享菜单，将**同一�
 - DeepSeek Harness 未运行时，会尝试打开 DeepSeek Harness；如果打开失败，会向用户报错。分享内容会暂存在本机，待应用和插件启动后继续接收。
 - 确认转发成功后，立即删除本工具里的分享副本和转发记录。
 
-DSH Share 提供包含 Apple Silicon 和 Intel 两个架构的 Universal 2 DMG（[下载最新版本](https://github.com/bakkhos8/dsh-macos-share/releases/latest)），设置助手会自动连接 Harness 桌面版。安装及日常使用无需 Python 或单独的 Node.js。也可以选择从源码安装，兼容性范围见[兼容性说明](docs/validation.md)。
+DSH Share 提供包含 Apple Silicon 和 Intel 两个架构的 Universal 2 DMG（[下载最新版本](https://github.com/AI2lab/dsh-macos-share/releases/latest)），设置助手会自动连接 Harness 桌面版。安装及日常使用无需 Python 或单独的 Node.js。也可以选择从源码安装，兼容性范围见[兼容性说明](docs/validation.md)。
 
 ## 下载
 
 支持两种安装方式，任选其一即可：
 
-- **方式 A — 直接安装 DMG，适合普通用户**：[最新发布](https://github.com/bakkhos8/dsh-macos-share/releases/latest)，下载 `DSHShare-<version>-universal2.dmg` 及其 `.sha256`；
+- **方式 A — 直接安装 DMG，适合普通用户**：[最新发布](https://github.com/AI2lab/dsh-macos-share/releases/latest)，下载 `DSHShare-<version>-universal2.dmg` 及其 `.sha256`；
 - **方式 B — 从源码编译安装，适合专业开发者**：克隆本仓库，按[方式 B](#方式-b--从源码编译安装适合专业开发者)操作。
 
 版本变化记录：[CHANGELOG.md](CHANGELOG.md)。

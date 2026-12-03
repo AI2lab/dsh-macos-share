@@ -19,13 +19,13 @@ English | [简体中文](README.zh-CN.md)
 - If DeepSeek Harness is not running, DSH Share attempts to open it. If opening fails, an error is reported to the user. Shared content remains queued locally until the app and plugin start.
 - After confirmed forwarding, DSH Share immediately removes its local copies and forwarding records.
 
-DSH Share provides a Universal 2 DMG containing Apple Silicon and Intel binaries — [download the latest release](https://github.com/bakkhos8/dsh-macos-share/releases/latest). Its setup assistant connects to Harness desktop automatically. Installation and everyday use require neither Python nor a standalone Node.js runtime. Source installation is also available; see [compatibility](docs/validation.md) for supported environments and verification limits.
+DSH Share provides a Universal 2 DMG containing Apple Silicon and Intel binaries — [download the latest release](https://github.com/AI2lab/dsh-macos-share/releases/latest). Its setup assistant connects to Harness desktop automatically. Installation and everyday use require neither Python nor a standalone Node.js runtime. Source installation is also available; see [compatibility](docs/validation.md) for supported environments and verification limits.
 
 ## Download
 
 Two installation paths are supported, and you only need one:
 
-- **Option A — prebuilt DMG, for general users**: [latest release](https://github.com/bakkhos8/dsh-macos-share/releases/latest) — `DSHShare-<version>-universal2.dmg` plus its `.sha256`.
+- **Option A — prebuilt DMG, for general users**: [latest release](https://github.com/AI2lab/dsh-macos-share/releases/latest) — `DSHShare-<version>-universal2.dmg` plus its `.sha256`.
 - **Option B — build from source, for professional developers**: clone this repository and follow [Option B](#option-b--build-and-install-from-source-for-professional-developers).
 
 Changes between versions: [CHANGELOG.md](CHANGELOG.md).

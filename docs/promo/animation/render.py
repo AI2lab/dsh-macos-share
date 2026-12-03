@@ -466,7 +466,7 @@ def draw_outro(st: Stage, t: float):
     st.text(0, 116, "开源免费  ·  macOS 13 起  ·  Apple 芯片与 Intel", 23, color=INK_FAINT, alpha=a3)
 
     a4 = window(t, 20.4, 0.5, None, 0.1)
-    st.text(0, 190, "github.com/bakkhos8/dsh-macos-share", 24, color=ACCENT_LIGHT, alpha=a4, latin=True)
+    st.text(0, 190, "github.com/AI2lab/dsh-macos-share", 24, color=ACCENT_LIGHT, alpha=a4, latin=True)
 
 
 # ---------------------------------------------------------------- frame

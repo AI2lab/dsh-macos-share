@@ -11,7 +11,7 @@ First public release.
 - New application icon.
 - Documentation: [design](docs/design.md), [signing and diagnostics](docs/signing.md), [compatibility and verification](docs/validation.md), [known issues](KNOWN-ISSUES.md), [marketplace listing](docs/market/README.md).
 
-Install: `DSHShare-0.2.0-universal2.dmg` from the [latest release](https://github.com/bakkhos8/dsh-macos-share/releases/latest). The DMG is ad-hoc signed and not notarized; see [signing](docs/signing.md).
+Install: `DSHShare-0.2.0-universal2.dmg` from the [latest release](https://github.com/AI2lab/dsh-macos-share/releases/latest). The DMG is ad-hoc signed and not notarized; see [signing](docs/signing.md).
 
 ---
 
@@ -26,4 +26,4 @@ Install: `DSHShare-0.2.0-universal2.dmg` from the [latest release](https://githu
 - 新的应用图标。
 - 文档：[架构](docs/design.md)、[签名与诊断](docs/signing.md)、[兼容性与验证](docs/validation.md)、[已知限制](KNOWN-ISSUES.md)、[市场收录](docs/market/README.md)。
 
-安装：从[最新发布](https://github.com/bakkhos8/dsh-macos-share/releases/latest)下载 `DSHShare-0.2.0-universal2.dmg`。DMG 使用 ad-hoc 签名、未经 Apple 公证，详见[签名说明](docs/signing.md)。
+安装：从[最新发布](https://github.com/AI2lab/dsh-macos-share/releases/latest)下载 `DSHShare-0.2.0-universal2.dmg`。DMG 使用 ad-hoc 签名、未经 Apple 公证，详见[签名说明](docs/signing.md)。
